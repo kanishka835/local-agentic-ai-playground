@@ -28,7 +28,7 @@ core patterns from first principles.
 | Stage | Focus | Status |
 |-------|-------|--------|
 | 1 | First local LLM call via LangChain + Ollama | Complete |
-| 2 | Document Q&A with RAG | Coming |
+| 2 | Document Q&A with RAG | Complete |
 | 3 | Tool-calling agent | Coming |
 | 4 | Memory + multi-agent | Coming |
 
@@ -41,6 +41,9 @@ Prerequisites: Python 3.10+, Ollama installed (https://ollama.com).
 3. Activate it: `.\venv\Scripts\Activate.ps1` (Windows)
 4. Install dependencies: `pip install -r requirements.txt`
 5. Run Stage 1: `python stage1_hello.py`
+6. Place any PDF you want to query in the project root as `document.pdf`
+7. Build the index: `python stage2_index.py`
+8. Ask questions: `python stage2_ask.py`
 
 ## Why I built this
 
